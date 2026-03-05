@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Толик</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: url('photos/.jpg') no-repeat center center/cover;
+}
+
+.overlay {
+    backdrop-filter: blur(20px);
+    background: rgba(0,0,0,0.5);
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.card {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.info {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.section {
+    margin-top: 40px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.video-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+video {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.story {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.signature {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="card">
+
+    <!-- Фото и основные данные -->
+    <div class="profile">
+        <img src="photos/.jpg" alt="Лера">
+        <h1>Толик 🏎️</h1>
+        <div class="info">
+            <p><b>Возраст:</b> 18</p>
+            <p><b>Откуда:</b> </p>
+            <p><b>Чем живёт:</b> Машинами, друзьями, готовкой и с микрожами))</p>
+        </div>
+    </div>
+
+    <!-- История -->
+    <div class="section">
+        <h2>Как он пришел к такой жизни</h2>
+        <div class="story">
+            ЦКУяевчспа
+        </div>
+    </div>
+
+    <!-- Видео -->
+    <div class="section">
+        <div class="video-title">🔥 Top Moment</div>
+        <video controls>
+            <source src="videos/.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+    </div>
+
+    <!-- Пожелание -->
+    <div class="footer">
+        ваяпыяряареаычреыр
+        <div class="signature">
+            С скоростью, Толик 🥗
+        </div>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>

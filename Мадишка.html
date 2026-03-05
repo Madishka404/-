@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мадишка</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: url('photos/Мадишка4.jpg') no-repeat center center/cover;
+}
+
+.overlay {
+    backdrop-filter: blur(20px);
+    background: rgba(0,0,0,0.5);
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.card {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.info {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.section {
+    margin-top: 40px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.video-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+video {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.story {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.signature {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="card">
+
+    <!-- Фото и основные данные -->
+    <div class="profile">
+        <img src="photos/Мадишка1.jpg" alt="Лера">
+        <h1>Мадишка 🫡</h1>
+        <div class="info">
+            <p><b>Возраст:</b> 18</p>
+            <p><b>Откуда:</b> Астана</p>
+            <p><b>Чем живёт:</b> Курить, делать заказы ВБ, прогуливать пары и играть в кс</p>
+        </div>
+    </div>
+
+    <!-- История -->
+    <div class="section">
+        <h2>Как он пришел к такой жизни</h2>
+        <div class="story">
+            Одобрили грант в универ Петрика. Первые дни никого не знаю. Гулял один пока не познокомились из-за игры в Мафию. Но основное знакомство было через разетку со слов 
+"416 база приём". Сразу заобщался и началсь моя история в этой компании. Всегда был рад новым знакомством из-за чего перед выходом на улицу здороваюсь почти с каждым хоть и не знаю кто это... но они меня знают). Я очень рад то что встретил вас. Вы мои родные ёпта))!!!
+        </div>
+    </div>
+
+    <!-- Видео -->
+    <div class="section">
+        <div class="video-title">🔥 Top Moment</div>
+        <video controls>
+            <source src="videos/Мадишка.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+    </div>
+
+    <!-- Пожелание -->
+    <div class="footer">
+        Чтоб у вас всё было хорошо и удача вам улыбалась.
+Я никогда не буду жалеть о том что поступил в Петрик и познокомился с вами друзья)
+        <div class="signature">
+            С угаром, Мадишка 😘
+        </div>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
